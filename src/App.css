@@ -1,0 +1,293 @@
+/* ------------------------------- */
+/* Reset e Layout Básico           */
+/* ------------------------------- */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #0f0f0f; /* fundo escuro */
+  color: #0ff;
+}
+
+.content {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h2, h3, h4 {
+  margin-bottom: 10px;
+  color: #00fff7; /* neon azul */
+}
+
+/* ------------------------------- */
+/* Header e Footer                 */
+/* ------------------------------- */
+header, footer {
+  background-color: #111;
+  color: #0ff;
+  padding: 15px 20px;
+  text-align: center;
+}
+
+header a, footer a {
+  color: #ff00ff;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+header a:hover {
+  text-decoration: underline;
+  color: #00ff00;
+}
+
+/* ------------------------------- */
+/* Botões Neon                     */
+/* ------------------------------- */
+button {
+  background-color: #ff00ff; /* neon magenta */
+  color: #000;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+  box-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+}
+
+button:hover {
+  background-color: #00ff00; /* neon verde */
+  box-shadow: 0 0 10px #00ff00, 0 0 20px #00ff00;
+  color: #000;
+}
+
+/* ------------------------------- */
+/* Inputs, Selects e Textarea      */
+/* ------------------------------- */
+input[type="text"],
+input[type="number"],
+input[type="time"],
+textarea,
+select,
+input[type="file"] {
+  padding: 6px;
+  border-radius: 5px;
+  border: 2px solid #00fff7;
+  background-color: #111;
+  color: #0ff;
+  margin-bottom: 10px;
+  width: 100%;
+  max-width: 250px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #ff00ff;
+  box-shadow: 0 0 10px #ff00ff;
+}
+
+/* ------------------------------- */
+/* Mensagens de Erro               */
+/* ------------------------------- */
+.error-message {
+  color: #ff0000;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* ------------------------------- */
+/* Painel do Dono                  */
+/* ------------------------------- */
+.admin-dashboard {
+  background-color: #0f0f0f;
+  color: #0ff;
+  padding: 20px;
+}
+
+/* Salão Info */
+.salon-info {
+  margin-bottom: 30px;
+}
+
+.salon-info input,
+.salon-info input[type="file"] {
+  display: block;
+  margin-bottom: 10px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 2px solid #0ff;
+  background-color: #111;
+  color: #0ff;
+}
+
+.salon-info button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #ff00ff;
+  box-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+  font-weight: bold;
+}
+
+.salon-photo {
+  margin-top: 10px;
+  width: 200px;
+  border-radius: 8px;
+  border: 2px solid #0ff;
+}
+
+/* Cards Funcionários / Serviços */
+.cards-section {
+  margin-top: 30px;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.card {
+  background-color: #111;
+  padding: 15px;
+  border-radius: 10px;
+  width: 180px;
+  box-shadow: 0 0 10px #ff00ff, 0 0 20px #00ff00;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.add-card input {
+  margin-bottom: 5px;
+  width: 90%;
+}
+
+.add-card button {
+  margin-top: 5px;
+}
+
+/* Tabela de Agendamentos */
+.appointments-section {
+  margin-top: 30px;
+}
+
+.appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #111;
+}
+
+.appointments-table th,
+.appointments-table td {
+  padding: 8px;
+  border: 1px solid #0ff;
+}
+
+.appointments-table th {
+  background-color: #222;
+  color: #ff00ff;
+}
+
+.appointments-table tr:hover {
+  background-color: #0ff1;
+}
+
+/* ------------------------------- */
+/* Customer Page (lista de salões) */
+/* ------------------------------- */
+.customer-page {
+  padding: 20px 0;
+}
+
+.filter-section {
+  margin-bottom: 20px;
+}
+
+.filter-section input {
+  margin-right: 6px;
+}
+
+.salon-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0;
+}
+
+.salon-card {
+  background-color: #111;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ff00ff, 0 0 20px #00ff00;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  width: 220px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.salon-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff00ff, 0 0 30px #00ff00;
+}
+
+.salon-card img {
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+/* ------------------------------- */
+/* Booking Page (agendamento + avaliação) */
+/* ------------------------------- */
+.booking-page,
+.booking-section {
+  background-color: #111;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #0ff, 0 0 20px #ff00ff;
+  margin-top: 20px;
+}
+
+.booking-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.booking-section select,
+.booking-section input[type="time"],
+.booking-section textarea {
+  max-width: 250px;
+}
+
+.booking-section textarea {
+  height: 60px;
+  resize: vertical;
+}
+
+/* ------------------------------- */
+/* Responsividade                  */
+/* ------------------------------- */
+@media (max-width: 768px) {
+  .salon-list, .cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .salon-card, .card {
+    width: 90%;
+  }
+
+  .booking-section select,
+  .booking-section input[type="time"],
+  .booking-section textarea {
+    width: 100%;
+    max-width: 100%;
+  }
+}
